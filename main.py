@@ -186,7 +186,7 @@ def main():
 
     for index, links in sorted(groups.items()):
         number, username, password = accounts[index]
-        log(f"🚀 تشغيل Alnasry | القناة: @{TARGET_CHANNEL} | الحساب رقم {number} | {len(links)} روابط")
+        log(f"🚀 تشغيل Hody4 | القناة: @{TARGET_CHANNEL} | الحساب رقم {number} | {len(links)} روابط")
         try:
             with BrowserSender(username, password) as sender:
                 for link in links:

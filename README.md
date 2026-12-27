@@ -1,4 +1,4 @@
-# Alnasry
+# Hody4
 
 يسحب منشورات قناة `@muen2025` ويرسل طلب مشاهدة لكل رابط جديد مرة واحدة عبر GitHub Actions وPlaywright. يتولى Supabase تشغيل الـworkflow دوريًا.
 
@@ -8,7 +8,7 @@
 - الحساب 2: `SITE_USERNAME_2` و`SITE_PASSWORD_2`
 - الحساب 3: `SITE_USERNAME_3` و`SITE_PASSWORD_3`
 
-يمكن تشغيل workflow يدويًا من Actions > Alnasry > Run workflow. إعادة محاولة رابط يدويًا متاحة من workflow مستقل، ولا تدخل ضمن التشغيل المجدول.
+يمكن تشغيل workflow يدويًا من Actions > Hody4 > Run workflow. إعادة محاولة رابط يدويًا متاحة من workflow مستقل، ولا تدخل ضمن التشغيل المجدول.
 
 ## آلية التشغيل
 - يستدعي Supabase workflow الرئيسي في GitHub Actions كل 120 دقيقة.
